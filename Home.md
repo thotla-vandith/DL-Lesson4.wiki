@@ -62,8 +62,26 @@ Did the performance change?
 
 4.Build your own datasetby collecting images from the internetfor example: -Transportation images (Airplanes, Trains, Cars, ..) -Animals (Cats, Dogs, ..) -Creating Client application: create a webapplication interface for your model using Java script or use Flask library to upload images from your computer and pass them to your model for prediction. oTrain your model and save your model weights. oFor predictions load your model weights and do model prediction only. oShow your model class prediction in your application.
 
-![](https://github.com/thotla-vandith/DL-Lesson4/blob/master/Output%20Screenshots/01.png)
+![](https://github.com/thotla-vandith/DL-Lesson4/blob/master/Output%20Screenshots/16.png)
 
-![](https://github.com/thotla-vandith/DL-Lesson4/blob/master/Output%20Screenshots/01.png)
+![](https://github.com/thotla-vandith/DL-Lesson4/blob/master/Output%20Screenshots/17.png)
 
-             
+![](https://github.com/thotla-vandith/DL-Lesson4/blob/master/Output%20Screenshots/18.png)
+
+![](https://github.com/thotla-vandith/DL-Lesson4/blob/master/Output%20Screenshots/19.png)
+
+![](https://github.com/thotla-vandith/DL-Lesson4/blob/master/Output%20Screenshots/20.png)
+
+![](https://github.com/thotla-vandith/DL-Lesson4/blob/master/Output%20Screenshots/21.png)
+
+![](https://github.com/thotla-vandith/DL-Lesson4/blob/master/Output%20Screenshots/22.png)
+
+![](https://github.com/thotla-vandith/DL-Lesson4/blob/master/Output%20Screenshots/23.png)
+
+![](https://github.com/thotla-vandith/DL-Lesson4/blob/master/Output%20Screenshots/24.png)             
+
+![](https://github.com/thotla-vandith/DL-Lesson4/blob/master/Output%20Screenshots/25.png)
+
+![](https://github.com/thotla-vandith/DL-Lesson4/blob/master/Output%20Screenshots/26.png)
+
+![](https://github.com/thotla-vandith/DL-Lesson4/blob/master/Output%20Screenshots/27.png)
