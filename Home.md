@@ -23,8 +23,7 @@ Image Classification with CNN
 
 #### In-class programming:
 
-1. Follow the instruction below and then report how the performance changed. (apply all at once)
-Did the performance change?
+Initially, we need to load and run the data (as given in class)
 
 ![](https://github.com/thotla-vandith/DL-Lesson4/blob/master/Output%20Screenshots/01.png)
 
@@ -35,6 +34,9 @@ Did the performance change?
 ![](https://github.com/thotla-vandith/DL-Lesson4/blob/master/Output%20Screenshots/04.png)
 
 ![](https://github.com/thotla-vandith/DL-Lesson4/blob/master/Output%20Screenshots/05.png)
+
+1. Follow the instruction below and then report how the performance changed. (apply all at once)
+Did the performance change?
 
 ![](https://github.com/thotla-vandith/DL-Lesson4/blob/master/Output%20Screenshots/06.png)
 
